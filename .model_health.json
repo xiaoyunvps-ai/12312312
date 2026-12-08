@@ -1,0 +1,34 @@
+{
+ "ark_vision": {
+  "ts": 1796724353.9604895,
+  "ms": 8177,
+  "ok": true,
+  "fails": 0,
+  "down_until": 0,
+  "err": ""
+ },
+ "ark": {
+  "ts": 1796724863.3449771,
+  "ms": 13892,
+  "ok": true,
+  "fails": 0,
+  "down_until": 0,
+  "err": ""
+ },
+ "doubao_tts": {
+  "ts": 1796724590.3863103,
+  "ms": 1400,
+  "ok": false,
+  "fails": 1,
+  "down_until": 1796725190.3863137,
+  "err": "豆包语音未开通该音色所属资源（403 resource not granted）。这个 BV 音色是「语音合成 1.0 小模型」，需要到豆包语音控制台开通该服务；或者直接换用 2.0 配音员（Vivi / 小何 / 邻家女孩 等）走大模型链路。"
+ },
+ "deepseek": {
+  "ts": 1796722433.091114,
+  "ms": 1571,
+  "ok": true,
+  "fails": 0,
+  "down_until": 0,
+  "err": ""
+ }
+}
